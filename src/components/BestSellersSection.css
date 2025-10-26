@@ -1,0 +1,251 @@
+.best-sellers-section {
+  width: 100%;
+  background-color: #10AC96;
+  padding: 80px 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.best-sellers-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 400;
+  font-size: 84px;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: #FFFEEB;
+  margin-bottom: 60px;
+}
+
+.carousel-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  height: 450px;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.carousel-content-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  height: 100%;
+  padding-top: 50px;
+}
+
+.item-slot {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.prev-item {
+  left: 0%;
+  transform: translateX(-150%) scale(0.7);
+  opacity: 0.5;
+  z-index: 1;
+}
+
+.current-item {
+  position: static;
+  transform: none;
+  opacity: 1;
+  z-index: 2;
+  width: auto;
+}
+
+.next-item {
+  right: 0%;
+  transform: translateX(150%) scale(0.7);
+  opacity: 0.5;
+  z-index: 1;
+}
+
+.carousel-item.large-bg {
+  background-color: #D9D9D9;
+  width: 320px;
+  height: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  clip-path: polygon(50% 0%, 95% 25%, 85% 75%, 60% 100%, 40% 100%, 15% 75%, 5% 25%);
+  border-radius: 20px; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  transition: all 0.5s ease;
+}
+
+.carousel-item .item-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-item.large-bg img {
+  width: 250px;
+  height: 250px;
+  object-fit: contain;
+}
+
+.carousel-item.small {
+  width: 180px;
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.carousel-item.small img {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+}
+
+.item-name {
+  font-family: 'Barlow Condensed', sans-serif;
+  text-transform: uppercase;
+  text-align: center;
+  color: #FFFEEB;
+  white-space: nowrap;
+}
+
+.item-name.large-name {
+  font-weight: 600;
+  font-size: 36px;
+}
+
+.item-name.small-name {
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.carousel-arrow {
+  font-size: 50px;
+  color: #FFFEEB;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  z-index: 10;
+  transition: color 0.2s;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.carousel-arrow:hover {
+  color: #D9D9D9;
+}
+
+.carousel-arrow.left {
+  left: 10px;
+}
+
+.carousel-arrow.right {
+  right: 10px;
+}
+
+@media screen and (max-width: 1024px) {
+  .carousel-item.large-bg {
+    width: 250px;
+    height: 250px;
+  }
+
+  .carousel-item.large-bg img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .carousel-item.small {
+    width: 140px;
+    height: 140px;
+  }
+
+  .carousel-item.small img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .item-name.large-name {
+    font-size: 28px;
+  }
+
+  .item-name.small-name {
+    font-size: 18px;
+  }
+
+  .carousel-container {
+    height: 350px;
+  }
+
+  .prev-item {
+    transform: translateX(-120%) scale(0.6);
+  }
+
+  .next-item {
+    transform: translateX(120%) scale(0.6);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .carousel-container {
+    height: 300px;
+  }
+
+  .best-sellers-title {
+    font-size: 50px;
+  }
+
+  .carousel-content-wrapper {
+    padding-top: 10px;
+    max-width: 100%;
+  }
+
+  .prev-item {
+    transform: translateX(-100%) scale(0.5); 
+    opacity: 0.3;
+  }
+
+  .next-item {
+    transform: translateX(100%) scale(0.5); 
+    opacity: 0.3;
+  }
+
+  .carousel-arrow {
+    font-size: 35px;
+  }
+
+  .carousel-arrow.left {
+    left: 5px;
+  }
+
+  .carousel-arrow.right {
+    right: 5px;
+  }
+
+  .carousel-item.large-bg {
+    width: 180px;
+    height: 180px;
+  }
+
+  .carousel-item.large-bg img {
+    width: 130px;
+    height: 130px;
+  }
+
+  .carousel-item.small {
+    display: none; 
+  }
+
+  .item-name.large-name {
+    font-size: 20px;
+  }
+}

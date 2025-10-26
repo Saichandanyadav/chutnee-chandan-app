@@ -1,0 +1,205 @@
+.hero-container {
+  width: 100vw;
+  height: 100vh;
+  background-image: url('/hero.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.hero-overlay {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 60px 80px;
+  box-sizing: border-box;
+}
+
+.hero-nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 1000;
+}
+
+.hero-icon {
+  height: 40px;
+  width: auto;
+  filter: brightness(0) invert(1);
+}
+
+.hero-menu {
+  display: flex;
+  gap: 40px;
+  position: relative;
+  z-index: 1000;
+}
+
+.hero-menu span {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  cursor: pointer;
+}
+
+.hero-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 1001;
+}
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+  z-index: 1002;
+}
+
+.reservation-btn {
+  width: 160px;
+  height: 50px;
+  padding: 15px 25px 15px 30px;
+  background: #FFFEEB;
+  border: none;
+  cursor: pointer;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.hero-center {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  height: 100%;
+  margin-left: 80px;
+  margin-top: 20px;
+}
+
+.hero-center h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 70px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #FFFEEB;
+  margin: 0 0 30px 0;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.view-menu-btn {
+  width: 160px;
+  height: 50px;
+  padding: 15px 25px 15px 30px;
+  background: #008DC8;
+  border: none;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #fff;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.book-table-btn {
+  width: 180px;
+  height: 50px;
+  padding: 15px 25px 15px 30px;
+  background: #FE1795;
+  border: none;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #fff;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 1024px) {
+  .hero-menu {
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background-color: rgba(0,0,0,0.85);
+    padding: 20px;
+    border-radius: 8px;
+    z-index: 1002;
+  }
+
+  .hero-menu.open {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .hero-nav-right {
+    gap: 15px;
+  }
+
+  .hero-center {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-center h1 {
+    font-size: 60px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hero-overlay {
+    padding: 60px 30px;
+  }
+
+  .hero-center h1 {
+    font-size: 45px;
+  }
+
+  .view-menu-btn {
+    width: 140px;
+    height: 45px;
+  }
+
+  .book-table-btn {
+    width: 160px;
+    height: 45px;
+  }
+
+  .reservation-btn {
+    width: 120px;
+    height: 40px;
+    padding: 10px;
+  }
+}
