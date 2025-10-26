@@ -1,20 +1,23 @@
 # Chutnée Restaurant Website
 
-This is a responsive and animated restaurant website built with **React** and **Framer Motion**. The website features multiple sections including a hero banner, about section, best sellers carousel, reservation section, most popular dishes, gallery, and footer. Smooth animations enhance the user experience as users scroll through the site.
+A fully responsive and animated restaurant website built with **React** and **Framer Motion**. The site features smooth scroll-triggered animations and multiple sections including a hero banner, about section, best sellers carousel, reservation section, most popular dishes, gallery, and footer.
+
+**Live Demo:** [Chutnée Live](https://chutnee-chandan-app.vercel.app/)  
+**GitHub Repository:** [Chutnée on GitHub](https://github.com/Saichandanyadav/chutnee-chandan-app)
 
 ## Features
 
-- **TopBar** with contact information and social media icons
+- **TopBar** with contact info and social media links
 - **Hero Section** with animated hero text and navigation
-- **About Section** describing the restaurant and its story
+- **About Section** highlighting the restaurant’s story
 - **Best Sellers Carousel** with animated images
 - **Reservation Section** with call-to-action button
 - **Most Popular Dishes** section
-- **Gallery Section** showcasing restaurant images
-- **Stay Connected** section for newsletter or social follow
-- **Footer** with links and contact info
-- Fully **responsive** for mobile, tablet, and desktop
-- Smooth **scroll-triggered animations** with Framer Motion
+- **Gallery Section** showcasing restaurant visuals
+- **Stay Connected** section for newsletter or social media
+- **Footer** with links and contact information
+- Fully **responsive** across mobile, tablet, and desktop
+- Smooth **scroll-triggered animations** using Framer Motion
 
 ## Technologies Used
 
@@ -29,13 +32,13 @@ This is a responsive and animated restaurant website built with **React** and **
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/chutnee-website.git
+git clone https://github.com/Saichandanyadav/chutnee-chandan-app.git
 ````
 
-2. Navigate into the project directory:
+2. Navigate to the project folder:
 
 ```bash
-cd chutnee-website
+cd chutnee-chandan-app
 ```
 
 3. Install dependencies:
@@ -50,12 +53,12 @@ npm install
 npm start
 ```
 
-The website will run at `http://localhost:3000`.
+The website will be available at `http://localhost:3000`.
 
 ## Folder Structure
 
 ```
-chutnee-website/
+chutnee-chandan-app/
 │
 ├─ public/
 │  ├─ icon.png
@@ -85,9 +88,9 @@ chutnee-website/
 
 ## Usage
 
-* Navigate through the website sections using scroll.
-* Use carousel arrows in the Best Sellers section to view different dishes.
-* Click the reservation button to reserve a table.
+* Scroll through the sections to experience animations.
+* Use the carousel arrows in the **Best Sellers** section to browse dishes.
+* Click the **Reservation** button to book a table.
 
 ## License
 
@@ -95,4 +98,4 @@ This project is **MIT Licensed**.
 
 ---
 
-Developed with ❤️ by [Sai Chandan Gundaboina].
+Developed with ❤️ by [Sai Chandan Gundaboina]
